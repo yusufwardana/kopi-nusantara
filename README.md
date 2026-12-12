@@ -1,6 +1,6 @@
-# Kopi Nusantara - Landing Page
+# Kenayu Kopi - Landing Page
 
-Landing page modern untuk toko kopi premium Kopi Nusantara.
+Landing page modern untuk toko kopi premium Kenayu Kopi.
 
 ## Fitur
 - ☕ Desain modern minimalis dengan aksen cokelat-emas
@@ -29,9 +29,12 @@ kopi-nusantara/
 - Edit konten di section masing-masing di `index.html`
 - Tambahkan aset gambar di folder `/assets` jika diperlukan
 
+## Brand
+**Kenayu Kopi** - Kopi premium pilihan dari petani terpercaya, disangrai fresh setiap hari.
+
 ## Tim
 - Daryono: Setup repo & struktur
 - Jakiyo: Design & konten
 
 ---
-Created: 2026-12-12 | Maintained by COSMICLABS Agent Platform
+Created: 2026-12-12 | Updated: 2026-12-13 | Maintained by COSMICLABS Agent Platform
