@@ -193,15 +193,19 @@ body {
 }
 
 .features li {
-    padding: 0.8rem 0;
+    position: relative;
+    padding-left: 1.5rem;
     font-size: 1.1rem;
     color: var(--dark-text);
     font-weight: 500;
 }
 
 .features li:before {
-    content: "";
-    display: inline-block;
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--secondary-gold);
+    font-weight: bold;
 }
 
 /* Contact Section */
